@@ -4,7 +4,7 @@ I put AI inside the systems companies already run — retrieval, extraction and 
 in existing **.NET / Java / Node** codebases. Twenty years of production backends first,
 models second.
 
-### Two things I build in the open
+### Tools I build in the open
 
 **[sim-ai-reader](https://github.com/McKayDai-MKD/sim-ai-reader)** — what an AI summarizer
 *actually* reads from your page. It reads a narrow window anchored on your H1, not the whole
@@ -14,6 +14,14 @@ so you can see what the model saw. Zero dependencies, one file.
 **[seo-log-monitor](https://github.com/McKayDai-MKD/seo-log-monitor)** — self-hosted crawler
 log monitor. Which bot, when, which URLs — grouped by category, with alerts for disguised
 crawlers and 404 storms. Single binary, no database, nothing leaves your machine.
+
+### Larger work
+
+**[site-engine](https://github.com/McKayDai-MKD/site-engine)** — a Java 17 / Micronaut
+rendering engine that serves many production websites from one JVM. A site is data, not a
+codebase: page structure and content come from a headless CMS, and the engine renders HTML
+with SEO metadata, sitemaps and structured data. 158 Java files, WireMock test suite, no
+frontend build step.
 
 ### Older work, kept public
 
