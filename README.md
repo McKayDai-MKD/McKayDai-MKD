@@ -28,6 +28,12 @@ codebase: page structure and content come from a headless CMS, and the engine re
 with SEO metadata, sitemaps and structured data. 158 Java files, WireMock test suite, no
 frontend build step.
 
+**[ink-formulation](https://github.com/McKayDai-MKD/ink-formulation)** — a coatings formulation
+calculator. Parts-by-weight in; solids, density, VOC and cost out, with the constraint checks
+that catch a bad batch before you make it. The part worth reading is what it refuses to do:
+when a VOC target sits below the floor the resin itself sets, it says so instead of inventing
+a dilution that doesn't work.
+
 ### Older work, kept public
 
 Written before models existed, and mostly the reason I'm comfortable inside other people's
