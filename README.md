@@ -11,6 +11,11 @@ models second.
 page, so a good intro written in the wrong place never gets seen. This restores that window
 so you can see what the model saw. Zero dependencies, one file.
 
+**[ai-search-audit](https://github.com/McKayDai-MKD/ai-search-audit)** — the other half: is the
+door even open? Checks sitemap, `llms.txt`, structured data, `sameAs` and which AI crawlers you
+block, then diffs against the previous run. Ships with a list of eight ways this kind of audit
+lies to you — fake 200s on missing files, GSC verification that only leaves a DNS trace.
+
 **[seo-log-monitor](https://github.com/McKayDai-MKD/seo-log-monitor)** — self-hosted crawler
 log monitor. Which bot, when, which URLs — grouped by category, with alerts for disguised
 crawlers and 404 storms. Single binary, no database, nothing leaves your machine.
