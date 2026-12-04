@@ -1,0 +1,33 @@
+# McKay Dai
+
+I put AI inside the systems companies already run — retrieval, extraction and evaluations
+in existing **.NET / Java / Node** codebases. Twenty years of production backends first,
+models second.
+
+### Two things I build in the open
+
+**[sim-ai-reader](https://github.com/McKayDai-MKD/sim-ai-reader)** — what an AI summarizer
+*actually* reads from your page. It reads a narrow window anchored on your H1, not the whole
+page, so a good intro written in the wrong place never gets seen. This restores that window
+so you can see what the model saw. Zero dependencies, one file.
+
+**[seo-log-monitor](https://github.com/McKayDai-MKD/seo-log-monitor)** — self-hosted crawler
+log monitor. Which bot, when, which URLs — grouped by category, with alerts for disguised
+crawlers and 404 storms. Single binary, no database, nothing leaves your machine.
+
+### Older work, kept public
+
+Written before models existed, and mostly the reason I'm comfortable inside other people's
+codebases: a [SQL parser](https://github.com/McKayDai-MKD/McKaySQLParser),
+a [SQL engine](https://github.com/McKayDai-MKD/SuperSqlEngine),
+a [toy compiler](https://github.com/McKayDai-MKD/toy-compiler) in Go,
+[a small language implementation](https://github.com/McKayDai-MKD/MyLanguage),
+a [neural network framework](https://github.com/McKayDai-MKD/NeuronFramework) written from
+scratch, a [workflow engine](https://github.com/McKayDai-MKD/Spheniscidae),
+[a state machine](https://github.com/McKayDai-MKD/StateMachine),
+[a split-table engine](https://github.com/McKayDai-MKD/SplitTableEngine).
+Mostly C#, 2015–2023.
+
+---
+
+**[mckaydai.com](https://mckaydai.com)** · mckay@mckaydai.com · [LinkedIn](https://www.linkedin.com/in/mckaydai/)
