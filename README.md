@@ -25,6 +25,10 @@ the CMS side: a Strapi 5 plugin that puts polish / illustrate / translate button
 editor and logs every invocation. Actions are configured as content types, so adding one is a row,
 not a deploy.
 
+**[turtle-ai](https://github.com/McKayDai-MKD/turtle-ai)** — tell two turtles apart from a phone
+photo. Zero training: YOLO-World detects, CLIP embeds, and HDBSCAN clusters the animals you
+haven't named yet — because in real life you photograph the turtle first and name it later.
+
 ### Larger work
 
 **[site-engine](https://github.com/McKayDai-MKD/site-engine)** — a Java 17 / Micronaut
