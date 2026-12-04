@@ -20,6 +20,11 @@ writes what a workflow generated back into Strapi, paired with the
 [pipelines](https://github.com/McKayDai-MKD/dify-workflows) that drive it. Long-form content
 generation that ends with a CMS entry instead of a copy-paste.
 
+**[strapi-ai-assistant](https://github.com/McKayDai-MKD/strapi-ai-assistant)** — the same idea from
+the CMS side: a Strapi 5 plugin that puts polish / illustrate / translate buttons in the entry
+editor and logs every invocation. Actions are configured as content types, so adding one is a row,
+not a deploy.
+
 ### Larger work
 
 **[site-engine](https://github.com/McKayDai-MKD/site-engine)** — a Java 17 / Micronaut
@@ -28,11 +33,10 @@ codebase: page structure and content come from a headless CMS, and the engine re
 with SEO metadata, sitemaps and structured data. 158 Java files, WireMock test suite, no
 frontend build step.
 
-**[ink-formulation](https://github.com/McKayDai-MKD/ink-formulation)** — a coatings formulation
-calculator. Parts-by-weight in; solids, density, VOC and cost out, with the constraint checks
-that catch a bad batch before you make it. The part worth reading is what it refuses to do:
-when a VOC target sits below the floor the resin itself sets, it says so instead of inventing
-a dilution that doesn't work.
+**[ink-formulation](https://github.com/McKayDai-MKD/ink-formulation)** — a whole domain system,
+not a snippet: Strapi catalogue + a calculation engine + a Dify workflow + the plugin between
+them. The calculator is deterministic and tested; it's the component allowed to say "this won't
+pass", including when a VOC target sits below the floor the resin itself sets.
 
 ### Older work, kept public
 
