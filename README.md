@@ -15,6 +15,11 @@ so you can see what the model saw. Zero dependencies, one file.
 log monitor. Which bot, when, which URLs — grouped by category, with alerts for disguised
 crawlers and 404 storms. Single binary, no database, nothing leaves your machine.
 
+**[dify-strapi-tools](https://github.com/McKayDai-MKD/dify-strapi-tools)** — a Dify plugin that
+writes what a workflow generated back into Strapi, paired with the
+[pipelines](https://github.com/McKayDai-MKD/dify-workflows) that drive it. Long-form content
+generation that ends with a CMS entry instead of a copy-paste.
+
 ### Larger work
 
 **[site-engine](https://github.com/McKayDai-MKD/site-engine)** — a Java 17 / Micronaut
